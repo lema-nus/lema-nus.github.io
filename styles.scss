@@ -1072,11 +1072,9 @@ p {
 .lab-list,
 .current-list,
 .alumni-list {
-  overflow-y: auto;
   overscroll-behavior: contain;
   padding-left: 0.05rem;
   padding-right: 0.5rem;
-  scrollbar-color: rgba(18, 63, 117, 0.32) transparent;
   scrollbar-gutter: stable;
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
@@ -1090,17 +1088,9 @@ p {
   outline-offset: 2px;
 }
 
-.current-list::-webkit-scrollbar {
-  width: 6px;
-}
-
-.current-list::-webkit-scrollbar-thumb {
-  background: rgba(18, 63, 117, 0.28);
-  border-radius: 999px;
-}
-
 .publication-list,
 .lab-list,
+.current-list,
 .alumni-list {
   overflow-y: scroll;
   scrollbar-color: #6f859e #edf1f5;
@@ -1110,6 +1100,7 @@ p {
 @supports selector(::-webkit-scrollbar) {
   .publication-list,
   .lab-list,
+  .current-list,
   .alumni-list {
     scrollbar-width: auto;
     scrollbar-color: auto;
@@ -1118,12 +1109,14 @@ p {
 
 .publication-list::-webkit-scrollbar,
 .lab-list::-webkit-scrollbar,
+.current-list::-webkit-scrollbar,
 .alumni-list::-webkit-scrollbar {
   width: 9px;
 }
 
 .publication-list::-webkit-scrollbar-track,
 .lab-list::-webkit-scrollbar-track,
+.current-list::-webkit-scrollbar-track,
 .alumni-list::-webkit-scrollbar-track {
   background: #edf1f5;
   border-radius: 999px;
@@ -1131,6 +1124,7 @@ p {
 
 .publication-list::-webkit-scrollbar-thumb,
 .lab-list::-webkit-scrollbar-thumb,
+.current-list::-webkit-scrollbar-thumb,
 .alumni-list::-webkit-scrollbar-thumb {
   background: #6f859e;
   border: 1px solid #edf1f5;
@@ -1140,6 +1134,7 @@ p {
 
 .publication-list::-webkit-scrollbar-thumb:hover,
 .lab-list::-webkit-scrollbar-thumb:hover,
+.current-list::-webkit-scrollbar-thumb:hover,
 .alumni-list::-webkit-scrollbar-thumb:hover {
   background: #476787;
 }

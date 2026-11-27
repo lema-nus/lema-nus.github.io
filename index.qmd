@@ -30,7 +30,7 @@ description: "Learning for Embodied Minds and Agents at the National University 
 ::: {.join-copy}
 
 ## Open Positions
-We welcome PhD students, postdoctoral researchers, and visiting students interested in building the next generation of embodied agents, with research directions including robot learning, world models, multimodal agents, data curation, and recursive self-improvement.
+We welcome PhD students, postdoctoral researchers, and visiting students interested in building the next generation of embodied agents, with research directions including robot learning, world models, and recursive self-improvement.
 
 :::
 ::: {.join-action}
@@ -155,17 +155,6 @@ Marcel Torne, Andy Tang, Yuejiang Liu, Chelsea Finn
 :::
 
 ::: {.publication-card}
-### Demo-SCORE: Curating Demonstrations using Online Experience
-
-Annie Chen, Alec Lessing, Yuejiang Liu, Chelsea Finn  
-
-<div class="publication-meta">
-<div class="publication-venue"><em>Robotics: Science and Systems (RSS), 2025</em></div>
-<div class="publication-links"><a class="pub-link" href="https://arxiv.org/abs/2503.03707">Paper</a><a class="pub-link" href="https://anniesch.github.io/demo-score/">Project</a><a class="pub-link" href="https://github.com/alessing/demo-score">Code</a></div>
-</div>
-:::
-
-::: {.publication-card}
 ### Bidirectional Decoding: Improving Action Chunking via Guided Test-Time Sampling
 
 Yuejiang Liu, Jubayer Ibn Hamid, Annie Xie, Yoonho Lee, Max Du, Chelsea Finn  
@@ -195,7 +184,6 @@ Yuejiang Liu, Jubayer Ibn Hamid, Annie Xie, Yoonho Lee, Max Du, Chelsea Finn
 - [Clément Callaert](https://clementcallaert.com/), January 2027 –
 - [Michal Tešnar](https://www.linkedin.com/in/michal-tesnar/), January 2027 –
 - [Sooyoung Ryu](https://sooyoung-ryu.github.io/), January 2027 –
-- [Zhizheng Zhao](https://zhizhengzhao.github.io/), January 2027 –
 :::
 :::
 
